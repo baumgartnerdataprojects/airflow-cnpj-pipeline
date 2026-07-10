@@ -1,0 +1,15 @@
+logs/
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.env
+*.env
+
+.DS_Store
+*:Zone.Identifier
